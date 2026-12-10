@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/iist-thiruvananthapuram-resume-template?ref=github)
 
-![IIST Thiruvananthapuram Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25b4e-d4f6-764b-b515-b62c9f2d65cc/1796829739830.webp)
+![IIST Thiruvananthapuram Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25b4e-d4f6-764b-b515-b62c9f2d65cc/1796829739830.webp)
 
 [Download the sample PDF](iist-thiruvananthapuram-resume-template.pdf)
 
